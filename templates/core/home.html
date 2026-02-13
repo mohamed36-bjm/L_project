@@ -1,0 +1,156 @@
+{% load static %}
+<style>
+    body{
+        background-color:#111;
+        color: white;
+        font-family: sans-serif;
+    }
+    .container{
+        background-color:#111;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-radius: 15px;
+    }
+    .equipement_services{
+        border-radius: 15px;
+        height: 130px;
+    }
+    .equipement_services h3{
+        padding: 6px 10px;
+    }
+    .equipement_services i{
+        color: rgb(104, 206, 104);
+    }
+    ul{
+        list-style: none !important;
+    }
+    div{
+        background-color: #222;
+    }
+    .a_propos{
+        height: 100px;
+        border-radius: 15px;
+    }
+    .a_propos h3{
+        padding: 6px 10px;
+    }
+    .a_propos p{
+        padding: 0 10px;
+    }
+    .horaire{
+        height: 240px;
+        border-radius: 15px;
+    }
+    .horaire h3{
+        padding: 6px 10px;
+    }
+    .horaire h4{
+        padding: 0 10px;
+    }
+    .horaire p{
+        padding: 0 15px;
+    }
+    .equipement_horaire{
+        
+        border-radius: 15px;
+        background-color: #111;
+    }
+    .contacter{
+        width: 250px;
+        height: 300px;
+        padding: 50px;
+        margin-right: 40px;
+        border-radius: 15px;
+    }
+    .contacter button{
+        padding: 10px;
+        color: white;
+        background-color: blue;
+        border-radius: 8px;
+        font-size: 20px;
+        outline: none;
+        border: none;
+        margin-left: 30px;
+    }
+    .contacter button:hover,.commencer button:hover{
+        cursor: pointer;
+    }
+    .contacter h3{
+        margin-left: 20px;
+    }
+    .commencer {
+        text-align: center;
+       width: 50%;
+       margin-left: 300px;
+       border-radius: 15px;
+       height: 100px;
+    }
+    .commencer button{
+        padding: 10px;
+        color: rgb(0, 0, 0);
+        background-color: rgb(228, 100, 100);
+        border-radius: 8px;
+        font-size: 20px;
+        outline: none;
+        border: none;
+        margin-top: 10px;
+    }
+</style>
+<!--image-->
+<div><img style="height: 400px;width: 100%;" src="{% static 'images/4.png' %}" alt=""></div>
+<!--A propos-->
+<div class="a_propos">
+    <h3>À Propos</h3>
+    <p>Cette salle de sport dispose d’équipements modernes et bien entretenus, offrant un cadre propice à l’entraînement. Le personnel est accueillant et compétent, toujours prêt à donner des conseils. Les installations incluent une piscine propre et un espace dédié aux femmes. L’établissement est soigneusement nettoyé et maintenu en parfait état de propreté.</p>
+</div>
+<!--equipement et services-->
+<div class="container">
+<div class="equipement_horaire">    
+<div class="equipement_services">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <h3>Equipement&Services</h3>
+    <ul>
+        <li><i class="far fa-check-circle"></i>  Picine</li>
+        <li><i class="far fa-check-circle"></i> Vestiaire</li>
+        <li><i class="far fa-check-circle"></i>Equipement modernes</li>
+        <li><i class="far fa-check-circle"></i> salle de sport special femmes</li>
+    </ul>
+</div>
+<br>
+<!--horaire-->
+<div class="horaire">
+    <h3>Horaires d'ouverture</h3>
+    <h4 style="color: rgb(78, 171, 193);"> Hommes</h4>
+    <p>samedi-mardi-jeudi:  8:00 à 13:00 | 18:00 à 22:30</p>
+    <p>dimanche-lundi-mercredi:8:00 à 22:30</p>
+    <h4 style="color: pink;">Femmes</h4>
+    <p>samedi-mardi-jeudi-vendredi:  13:00 à 18:00</p>
+</div>
+</div>
+<div class="contacter">
+    <h3>information de contact</h3>
+    <br>
+    <p><i style="color: rgb(0, 157, 255);" class="fa-solid fa-location-dot"></i>Adresse : WQC3+29W, Bd Seddik Benyahia, Annaba</p>
+    <br>
+    <p><i style="color: rgb(34, 182, 34);" class="fa-solid fa-phone"></i>Téléphone : +213 667 89 23 10</p>
+    <br>
+    <button>Contatcer la salle</button>
+</div>
+</div>
+<!--map-->
+<div style="background-color: #111;">
+    <h3>Localisation</h3>
+<iframe
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1569.6921869603356!2d7.75083!3d36.9201053!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12f007fb61be69bb%3A0x981cb5802a69a2ea!2sPowerfitness%20NORD%20Valmascort!5e0!3m2!1sen!2sdz!4v1700000000000"
+  width="100%"
+  height="450"
+  style="border:0;"
+  allowfullscreen=""
+  loading="lazy">
+</iframe></div>
+<!--Commencer-->
+<div class="commencer">
+    <p>si vous etes intérisser avec notre activité cliquer sur ce boutton</p>
+    <a href="{% url 'register' %}"><button>Commencer</button></a>
+</div>
